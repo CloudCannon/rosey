@@ -22,7 +22,7 @@ portpicker = "0.1"
 actix-web = "4"
 actix-files = "0.7"
 tokio = { version = "1.52.3", features = ["macros", "rt-multi-thread", "time"] }
-notify = "8.2.0"
+notify = "9.0.0"
 charabia = "0.10.0"
 path-slash = "0.2"
 url = "2"
